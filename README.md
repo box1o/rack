@@ -4,7 +4,11 @@ A 10-inch homelab and electronics bench with 8U of front rails, an aluminum fram
 
 [SolidCraft assembly](rack.sc) · [Control mapping](docs/controls.md)
 
-![Assembled rack viewed from the front](images/rack.png)
+![Rack with honeycomb panels installed](images/assembled.png)
+
+| Rear and side panels | Front panel layout |
+| --- | --- |
+| ![Rear view with panels installed](images/rear.png) | ![Front controls and ports](images/face.png) |
 
 ## Layout
 
@@ -25,6 +29,8 @@ A 10-inch homelab and electronics bench with 8U of front rails, an aluminum fram
 
 Open [rack.sc](rack.sc) in SolidCraft. The assembly uses 20 × 20 × 1 mm aluminum angles. The PC tray rests on a separate rear support with a continuous aluminum core. Toggle the honeycomb panels in the body browser to inspect the interior.
 
-![Rear view showing the tray and internal supports](images/inside.png)
+| Open frame | Rear tray supports |
+| --- | --- |
+| ![Front with panels removed](images/rack.png) | ![Rear with panels removed](images/inside.png) |
 
 This is a fit study. Check the motherboard mounting holes, connector positions and cable clearance against your hardware before printing. The load capacity and cooling performance have not been tested.
