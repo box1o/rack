@@ -1,0 +1,8 @@
+# SolidCraft recovery files
+*.sc.bak
+*.sc.bak.*
+*.sc.tmp
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
