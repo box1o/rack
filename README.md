@@ -2,7 +2,7 @@
 
 A 10-inch homelab and electronics bench with 8U of front rails, an aluminum frame and removable printed panels.
 
-[SolidCraft assembly](rack.sc) · [Control mapping](docs/controls.md)
+[SolidCraft assembly](rack.sc) · [Interactive viewer](viewer/) · [Control mapping](docs/controls.md)
 
 ![Rack with honeycomb panels installed](images/assembled.png)
 
@@ -16,7 +16,7 @@ A 10-inch homelab and electronics bench with 8U of front rails, an aluminum fram
 | --- | --- |
 | U7–U8 | 5-inch MPI5001 touchscreen, two encoders and four buttons |
 | U5–U6 | ASUS X512DA server board on a reinforced tray |
-| U4 | Raspberry Pi 5, two MS2109 HDMI capture modules and USB/Ethernet patch ports |
+| U4 | Raspberry Pi 5, two MS2109 HDMI capture modules, a 3 × 2 USB/Ethernet bank and a Jetson DisplayPort cable opening |
 | U3 | TP-Link TL-SG105PE PoE switch and Jetson Orin Nano |
 | U2 | Five Ethernet keystones and clearance for the folding power supply display |
 | U1 | Hantek 6022BE oscilloscope and FNIRSI DPS-150 power supply |
@@ -24,6 +24,12 @@ A 10-inch homelab and electronics bench with 8U of front rails, an aluminum fram
 ![Touchscreen and physical controls](images/controls.png)
 
 ![Network, capture and instrument panels](images/network.png)
+
+Below the rails are two Gridfinity drawers with travel stops.
+
+## Interactive viewer
+
+Run `cd viewer && bun install && bun run dev` from the repository root. See the [viewer guide](viewer/) for controls and CAD export instructions.
 
 ## Assembly
 

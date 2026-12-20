@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+}
+:root {
+  --background: #101010;
+  --foreground: #e2e2e2;
+  --surface: #282828;
+  --accent: #f2636b;
+  color-scheme: dark;
+}
+body {
+  background: radial-gradient(
+    ellipse at 50% 42%,
+    var(--surface),
+    var(--background) 76%
+  );
+  overflow: hidden;
+}
+canvas {
+  width: 100%;
+  height: 100dvh;
+  touch-action: none;
+  outline: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
